@@ -6,6 +6,7 @@ import HelloWorld from './components/HelloWorld.vue'
   <div>
     <h1>Hello! My name is Earl Josh E. Pantig.</h1>
     <p>Welcome to My First Vue.js App!</p>
+    <p>ITECC6 - Environment Setup Complete! ✅</p>
     <a href="https://vite.dev" target="_blank">
       <img src="/vite.svg" class="logo" alt="Vite logo" />
     </a>
